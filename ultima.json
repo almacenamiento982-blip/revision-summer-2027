@@ -1,41 +1,41 @@
 {
  "etiqueta": {
-  "es": "Edición del 23 nov · revisión 29 nov",
-  "en": "Nov 23 edition · Nov 29 review"
+  "es": "Edición del 30 nov",
+  "en": "Nov 30 edition"
  },
- "actualizado": "2026-11-29T23:47:29Z",
+ "actualizado": "2026-11-30T13:43:54Z",
  "act_txt": {
-  "es": "dom 29 nov (revisión de correos)",
-  "en": "Sun, Nov 29 (email review)"
+  "es": "lun 30 nov, 8:43 a. m.",
+  "en": "Mon, Nov 30, 8:43 AM"
  },
  "prox_txt": {
-  "es": "lun 30 nov",
-  "en": "Mon, Nov 30"
+  "es": "lun 7 dic",
+  "en": "Mon, Dec 7"
  },
  "prox_nota": {
   "es": "se actualiza a mano",
   "en": "updated manually"
  },
  "resumen": {
-  "es": "Black Friday en casi toda la competencia: Barça ($60 con código), Real Madrid ($50 extra en Akinji y hasta $130 en Avanza) y Man City ($60). Aun con esos códigos, nuestro $429 sigue siendo el precio europeo más bajo hasta el 1-dic; Inter se queda en $449 sin Black Friday.",
-  "en": "Black Friday across almost all competitors: Barça ($60 with a code), Real Madrid ($50 extra at Akinji and up to $130 at Avanza) and Man City ($60). Even with those codes, our $429 is still the lowest European price until Dec 1; Inter stays at $449 with no Black Friday."
+  "es": "El Black Friday cerró en Barça y Man City; hoy Barça pasa a Cyber Monday ($50, solo el 30-nov) y Real Madrid-Akinji alarga su código de $50 unos 5 días. Nuestro $429 sigue siendo el precio europeo más bajo hasta el 1-dic; Inter sigue en $449 y ya marca cupos limitados.",
+  "en": "Black Friday closed at Barça and Man City; today Barça switches to Cyber Monday ($50, Nov 30 only) and Real Madrid-Akinji extends its $50 code about 5 days. Our $429 is still the lowest European price until Dec 1; Inter stays at $449 and now shows limited spots."
  },
  "tendencias": [
   {
-   "es": "Black Friday: Barça −$60, Real Madrid −$50/−$130, Man City −$60",
-   "en": "Black Friday: Barça −$60, Real Madrid −$50/−$130, Man City −$60"
+   "es": "Cyber Monday: Barça −$50 (solo hoy)",
+   "en": "Cyber Monday: Barça −$50 (today only)"
   },
   {
-   "es": "Seguimos con el precio europeo más bajo ($429)",
-   "en": "We still have the lowest European price ($429)"
+   "es": "Real Madrid-Akinji alarga su código de $50",
+   "en": "Real Madrid-Akinji extends its $50 code"
   },
   {
-   "es": "Atlético salta a 231 anuncios; nuestra agencia, segunda con 88",
-   "en": "Atlético jumps to 231 ads; our agency second with 88"
+   "es": "Seguimos con el precio europeo más bajo ($429) hasta el 1-dic",
+   "en": "We still have the lowest European price ($429) until Dec 1"
   },
   {
-   "es": "Inter se mantiene en $449, sin Black Friday",
-   "en": "Inter stays at $449, no Black Friday"
+   "es": "Nuestra cuenta sube a 104 anuncios; Atlético baja a 195",
+   "en": "Our account rises to 104 ads; Atlético drops to 195"
   }
  ],
  "bloques": [
@@ -46,16 +46,16 @@
    },
    "items": [
     {
-     "es": "Con los códigos, Barça queda en $489 y Real Madrid-Akinji en $499 (hasta el 30-nov): siguen por encima de nuestro $429, que vence el 1-dic.",
-     "en": "With the codes, Barça is at $489 and Real Madrid-Akinji at $499 (until Nov 30): still above our $429, which ends Dec 1."
+     "es": "Hoy, con sus códigos, Barça y Real Madrid-Akinji quedan en $499; el código de Akinji sigue activo después del 30-nov. Nuestro $429 vence el 1-dic.",
+     "en": "Today, with their codes, Barça and Real Madrid-Akinji are at $499; the Akinji code stays active after Nov 30. Our $429 ends on Dec 1."
     },
     {
-     "es": "Barça, Real Madrid y Man City llevan el Black Friday al correo y al anuncio; Real Madrid Foundation Camps ya mandó cuatro correos (20, 22, 23 y 25-nov). Barça y Man City cerraron sus $60 el 27-nov; Real Madrid Foundation Camps siguió el 28 y el 29-nov con correos de \"últimas horas\" de Black Friday.",
-     "en": "Barça, Real Madrid and Man City take Black Friday to email and ads; Real Madrid Foundation Camps has already sent four emails (Nov 20, 22, 23 and 25). Barça and Man City closed their $60 offers on Nov 27; Real Madrid Foundation Camps kept sending Black Friday \"last hours\" emails on Nov 28 and 29."
+     "es": "Real Madrid Foundation Camps mandó tres correos de Black Friday en tres días (27, 28 y 29-nov) y Barça uno de Cyber Monday el 30-nov.",
+     "en": "Real Madrid Foundation Camps sent three Black Friday emails in three days (Nov 27, 28 and 29) and Barça a Cyber Monday email on Nov 30."
     },
     {
-     "es": "En Instagram publicamos 1,6 veces por semana, frente a 4,2 de Barça y 6,8 de Real Madrid-Avanza, con una interacción parecida (0,42 %).",
-     "en": "On Instagram we post 1.6 times a week, versus 4.2 for Barça and 6.8 for Real Madrid-Avanza, with similar engagement (0.42%)."
+     "es": "En Instagram publicamos 2,0 veces por semana, frente a 5,1 de Barça y 7 de Real Madrid-Avanza.",
+     "en": "On Instagram we post 2.0 times a week, versus 5.1 for Barça and 7 for Real Madrid-Avanza."
     }
    ]
   }
